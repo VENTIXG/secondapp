@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World of Energy — Μπαταρίες Αυτοκινήτων & Υβριδικών | Χαϊδάρι</title>
+<meta name="description" content="Μπαταρίες αυτοκινήτων, υβριδικών, μοτοσυκλετών, φωτοβολταϊκών & σκαφών. 40+ χρόνια εμπειρίας. Δωρεάν τοποθέτηση & άμεση παράδοση. Κύπρου 9, Χαϊδάρι — 21 1333 1645.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>⚡ Δωρεάν τοποθέτηση σε όλες τις μπαταρίες αυτοκινήτου</span>
+    <div class="topbar-links">
+      <a href="tel:2113331645">📞 21 1333 1645</a>
+      <a href="mailto:info@worldofenergy.gr">✉️ info@worldofenergy.gr</a>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="#" class="logo" aria-label="World of Energy">
+      <span class="logo-bolt">⚡</span>
+      <span class="logo-text">World <em>of</em> Energy</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-link active">Αρχική</a>
+      <a href="#categories" class="nav-link">Κατηγορίες</a>
+      <a href="#products" class="nav-link">Προϊόντα</a>
+      <a href="#hybrid" class="nav-link">Υβριδικές</a>
+      <a href="#why" class="nav-link">Γιατί εμάς</a>
+      <a href="#contact" class="nav-link">Επικοινωνία</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="cartBtn" aria-label="Καλάθι">
+        🛒 <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn burger" id="burger" aria-label="Μενού">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <span class="badge">40+ χρόνια εμπειρίας · 4.8★ (336 κριτικές)</span>
+      <h1>Η ενέργεια που κινεί<br><span class="grad">το αυτοκίνητό σας</span></h1>
+      <p>Μπαταρίες για αυτοκίνητα, υβριδικά, μοτοσυκλέτες, σκάφη και φωτοβολταϊκά. Άμεση παράδοση, δωρεάν τοποθέτηση και εγγύηση σε κάθε αγορά.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">Δείτε τα προϊόντα</a>
+        <a href="tel:2113331645" class="btn btn-ghost">📞 Καλέστε μας τώρα</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>40+</strong><span>Χρόνια</span></div>
+        <div><strong>10.000+</strong><span>Πελάτες</span></div>
+        <div><strong>2 έτη</strong><span>Εγγύηση</span></div>
+        <div><strong>Αυθημερόν</strong><span>Παράδοση</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="battery-card float">
+        <div class="battery-icon">🔋</div>
+        <h3>Υβριδικές Μπαταρίες</h3>
+        <p>Toyota · Honda · Lexus</p>
+        <span class="pill">Έως 3 έτη εγγύηση</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Finder -->
+<section class="finder">
+  <div class="container">
+    <div class="finder-box">
+      <h2>🔎 Βρείτε τη σωστή μπαταρία</h2>
+      <form id="finderForm" class="finder-form">
+        <select id="fMake" required>
+          <option value="">Μάρκα οχήματος</option>
+          <option>Toyota</option><option>Honda</option><option>Lexus</option>
+          <option>Mercedes-Benz</option><option>Volkswagen</option><option>BMW</option>
+          <option>Fiat</option><option>Opel</option><option>Άλλη</option>
+        </select>
+        <select id="fType" required>
+          <option value="">Τύπος</option>
+          <option>Συμβατικό</option><option>Υβριδικό</option><option>Start-Stop</option><option>Μοτοσυκλέτα</option>
+        </select>
+        <input type="text" id="fModel" placeholder="Μοντέλο (π.χ. Yaris 2018)">
+        <button type="submit" class="btn btn-primary">Αναζήτηση</button>
+      </form>
+      <p class="finder-note" id="finderNote"></p>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-head">
+      <h2>Κατηγορίες Προϊόντων</h2>
+      <p>Ό,τι μπαταρία χρειάζεστε, σε ένα μέρος.</p>
+    </div>
+    <div class="cat-grid" id="catGrid">
+      <button class="cat-card" data-cat="car"><span>🚗</span><h3>Αυτοκινήτου</h3><p>Bosch · Varta · Exide · Banner</p></button>
+      <button class="cat-card" data-cat="hybrid"><span>🔋</span><h3>Υβριδικές</h3><p>Toyota · Honda · Lexus</p></button>
+      <button class="cat-card" data-cat="moto"><span>🏍️</span><h3>Μοτοσυκλέτας</h3><p>AGM · GEL · Lithium</p></button>
+      <button class="cat-card" data-cat="marine"><span>⛵</span><h3>Σκαφών</h3><p>Deep cycle · Dual purpose</p></button>
+      <button class="cat-card" data-cat="solar"><span>☀️</span><h3>Φωτοβολταϊκών</h3><p>Solar · Off-grid</p></button>
+      <button class="cat-card" data-cat="truck"><span>🚚</span><h3>Φορτηγών</h3><p>Heavy duty · SHD</p></button>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="section section-alt" id="products">
+  <div class="container">
+    <div class="section-head">
+      <h2>Τα Προϊόντα μας</h2>
+      <p>Επιλεγμένες μπαταρίες κορυφαίων κατασκευαστών με εγγύηση.</p>
+    </div>
+    <div class="toolbar">
+      <input type="search" id="searchInput" placeholder="Αναζήτηση προϊόντος…" aria-label="Αναζήτηση">
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">Όλα</button>
+        <button class="chip" data-filter="car">Αυτοκινήτου</button>
+        <button class="chip" data-filter="hybrid">Υβριδικές</button>
+        <button class="chip" data-filter="moto">Μοτοσυκλέτας</button>
+        <button class="chip" data-filter="marine">Σκαφών</button>
+        <button class="chip" data-filter="solar">Φωτοβολταϊκών</button>
+        <button class="chip" data-filter="truck">Φορτηγών</button>
+      </div>
+      <select id="sortSelect" aria-label="Ταξινόμηση">
+        <option value="pop">Δημοφιλή</option>
+        <option value="asc">Τιμή: Αύξουσα</option>
+        <option value="desc">Τιμή: Φθίνουσα</option>
+      </select>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+    <p class="empty" id="emptyMsg" hidden>Δεν βρέθηκαν προϊόντα. Δοκιμάστε άλλη αναζήτηση.</p>
+  </div>
+</section>
+
+<!-- Hybrid highlight -->
+<section class="section hybrid-section" id="hybrid">
+  <div class="container hybrid-inner">
+    <div>
+      <span class="badge badge-light">Η ειδικότητά μας</span>
+      <h2>Υβριδικές Μπαταρίες με Εγγύηση</h2>
+      <p>Εξειδικευόμαστε στην επισκευή και αντικατάσταση υβριδικών μπαταριών για Toyota, Honda, Lexus, Mercedes-Benz και Porsche. Ανακατασκευασμένες και καινούργιες μπαταρίες με έλεγχο κυψέλης-προς-κυψέλη.</p>
+      <ul class="checklist">
+        <li>✅ Διάγνωση με εξειδικευμένο εξοπλισμό</li>
+        <li>✅ Τοποθέτηση από πιστοποιημένους τεχνικούς</li>
+        <li>✅ Εγγύηση έως 3 έτη</li>
+        <li>✅ Δυνατότητα εξυπηρέτησης αυθημερόν</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary">Ζητήστε προσφορά</a>
+    </div>
+    <div class="hybrid-cards">
+      <div class="mini-card"><strong>Toyota Prius</strong><span>από 1.100€</span></div>
+      <div class="mini-card"><strong>Honda Civic IMA</strong><span>από 1.100€</span></div>
+      <div class="mini-card"><strong>Lexus RX450h</strong><span>από 3.300€</span></div>
+      <div class="mini-card"><strong>Toyota Yaris Hybrid</strong><span>από 1.250€</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Why us -->
+<section class="section" id="why">
+  <div class="container">
+    <div class="section-head">
+      <h2>Γιατί World of Energy;</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><span>🏆</span><h3>40+ Χρόνια Εμπειρίας</h3><p>Από το 1980 δίπλα στον Έλληνα οδηγό, με χιλιάδες ευχαριστημένους πελάτες.</p></div>
+      <div class="why-card"><span>🚀</span><h3>Άμεση Παράδοση</h3><p>Αυθημερόν παράδοση στην Αττική και αποστολή σε όλη την Ελλάδα.</p></div>
+      <div class="why-card"><span>🔧</span><h3>Δωρεάν Τοποθέτηση</h3><p>Δωρεάν τοποθέτηση και έλεγχος φόρτισης στο κατάστημά μας.</p></div>
+      <div class="why-card"><span>🛡️</span><h3>Πραγματική Εγγύηση</h3><p>Γραπτή εγγύηση έως 3 έτη και υποστήριξη μετά την πώληση.</p></div>
+    </div>
+    <div class="reviews">
+      <div class="review"><div class="stars">★★★★★</div><p>«Άψογη εξυπηρέτηση, άλλαξαν τη μπαταρία του Prius μου αυθημερόν!»</p><span>— Γιώργος Κ.</span></div>
+      <div class="review"><div class="stars">★★★★★</div><p>«Καλύτερες τιμές από παντού και δωρεάν τοποθέτηση. Τους προτείνω.»</p><span>— Μαρία Π.</span></div>
+      <div class="review"><div class="stars">★★★★★</div><p>«Επαγγελματίες. Με βοήθησαν να βρω τη σωστή μπαταρία για το σκάφος.»</p><span>— Νίκος Δ.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="section section-alt" id="contact">
+  <div class="container contact-grid">
+    <div>
+      <h2>Επικοινωνήστε μαζί μας</h2>
+      <p>Είμαστε εδώ για να σας βοηθήσουμε να βρείτε τη σωστή μπαταρία.</p>
+      <ul class="contact-list">
+        <li>📍 Κύπρου 9, Χαϊδάρι 124 61</li>
+        <li>📞 <a href="tel:2113331645">21 1333 1645</a></li>
+        <li>✉️ <a href="mailto:info@worldofenergy.gr">info@worldofenergy.gr</a></li>
+        <li>🕒 Δευ–Σάβ: 08:30 – 23:30</li>
+      </ul>
+      <iframe class="map" title="Χάρτης" loading="lazy"
+        src="https://www.google.com/maps?q=Kiprou+9,+Chaidari+124+61&output=embed"></iframe>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <h3>Στείλτε μας μήνυμα</h3>
+      <label>Ονοματεπώνυμο<input type="text" name="name" required></label>
+      <label>Τηλέφωνο<input type="tel" name="phone" required pattern="[0-9+ ]{10,}"></label>
+      <label>Email<input type="email" name="email" required></label>
+      <label>Μήνυμα<textarea name="message" rows="4" required placeholder="π.χ. Χρειάζομαι μπαταρία για Toyota Auris Hybrid 2016…"></textarea></label>
+      <button type="submit" class="btn btn-primary btn-block">Αποστολή μηνύματος</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="logo"><span class="logo-bolt">⚡</span> <span class="logo-text">World <em>of</em> Energy</span></div>
+      <p>Μπαταρίες για κάθε ανάγκη από το 1980. Ποιότητα, εγγύηση και εξυπηρέτηση που κάνει τη διαφορά.</p>
+    </div>
+    <div>
+      <h4>Κατηγορίες</h4>
+      <a href="#products">Μπαταρίες Αυτοκινήτου</a>
+      <a href="#hybrid">Υβριδικές Μπαταρίες</a>
+      <a href="#products">Μπαταρίες Μοτοσυκλέτας</a>
+      <a href="#products">Μπαταρίες Σκαφών</a>
+    </div>
+    <div>
+      <h4>Χρήσιμα</h4>
+      <a href="#why">Γιατί εμάς</a>
+      <a href="#contact">Επικοινωνία</a>
+      <a href="#home">Όροι & Εγγύηση</a>
+    </div>
+    <div>
+      <h4>Επικοινωνία</h4>
+      <a href="tel:2113331645">📞 21 1333 1645</a>
+      <a href="mailto:info@worldofenergy.gr">✉️ info@worldofenergy.gr</a>
+      <span>📍 Κύπρου 9, Χαϊδάρι 124 61</span>
+    </div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> World of Energy. Με επιφύλαξη παντός δικαιώματος.</div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Καλάθι αγορών">
+  <div class="cart-head">
+    <h3>🛒 Το καλάθι σας</h3>
+    <button class="icon-btn" id="closeCart" aria-label="Κλείσιμο">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-total">Σύνολο: <strong id="cartTotal">0,00 €</strong></div>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">Ολοκλήρωση παραγγελίας</button>
+    <button class="btn btn-ghost btn-block" id="clearCart">Άδειασμα καλαθιού</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
